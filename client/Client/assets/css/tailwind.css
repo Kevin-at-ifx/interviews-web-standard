@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* A few handy utilities */
+.card { @apply bg-white rounded-2xl shadow p-4; }
+.btn { @apply inline-flex items-center justify-center rounded-xl px-3 py-2 border text-sm font-medium transition; }
+.btn-primary { @apply btn bg-blue-600 text-white border-blue-600 hover:bg-blue-700; }
+.btn-outline { @apply btn border-gray-300 hover:bg-gray-50; }
+.input { @apply block w-full rounded-xl border border-gray-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500; }
+.label { @apply text-sm text-gray-600; }
