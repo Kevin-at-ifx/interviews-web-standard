@@ -1,0 +1,461 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32F33648-AC05-4698-B69C-35755BC4BCE8}|ApiController.Tests\\ApiController.Tests.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller.tests\\services\\taskservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F33648-AC05-4698-B69C-35755BC4BCE8}|ApiController.Tests\\ApiController.Tests.csproj|solutionrelative:apicontroller.tests\\services\\taskservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F33648-AC05-4698-B69C-35755BC4BCE8}|ApiController.Tests\\ApiController.Tests.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller.tests\\services\\tagservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F33648-AC05-4698-B69C-35755BC4BCE8}|ApiController.Tests\\ApiController.Tests.csproj|solutionrelative:apicontroller.tests\\services\\tagservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\models\\dtos\\createtagdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\models\\dtos\\createtagdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\models\\dtos\\tagdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\models\\dtos\\tagdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F33648-AC05-4698-B69C-35755BC4BCE8}|ApiController.Tests\\ApiController.Tests.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller.tests\\utils\\errorhandlertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F33648-AC05-4698-B69C-35755BC4BCE8}|ApiController.Tests\\ApiController.Tests.csproj|solutionrelative:apicontroller.tests\\utils\\errorhandlertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\models\\tasktag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\models\\tasktag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\models\\dtos\\createtaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\models\\dtos\\createtaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\services\\tagservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\services\\tagservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F33648-AC05-4698-B69C-35755BC4BCE8}|ApiController.Tests\\ApiController.Tests.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller.tests\\utils\\exceptionhandlingmiddlewaretests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F33648-AC05-4698-B69C-35755BC4BCE8}|ApiController.Tests\\ApiController.Tests.csproj|solutionrelative:apicontroller.tests\\utils\\exceptionhandlingmiddlewaretests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\utils\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\utils\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\utils\\errorhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\utils\\errorhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\services\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\services\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\services\\itagservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\services\\itagservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\models\\dtos\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\models\\dtos\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\migrations\\20250904130246_changeidtoguid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\migrations\\20250904130246_changeidtoguid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\migrations\\20250904123550_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\migrations\\20250904123550_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\controllers\\tagscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\controllers\\tagscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|c:\\users\\sa-si-bengfook\\desktop\\rnd\\infineon\\apicontroller\\apicontroller\\apicontroller\\apicontroller.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{9286B3B8-126F-497D-AA90-F9873A911B9F}|ApiController\\ApiController.csproj|solutionrelative:apicontroller\\apicontroller.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 173,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ErrorHandlerTests.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController.Tests\\Utils\\ErrorHandlerTests.cs",
+              "RelativeDocumentMoniker": "ApiController.Tests\\Utils\\ErrorHandlerTests.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController.Tests\\Utils\\ErrorHandlerTests.cs",
+              "RelativeToolTip": "ApiController.Tests\\Utils\\ErrorHandlerTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T15:53:07.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Program.cs",
+              "RelativeDocumentMoniker": "ApiController\\Program.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Program.cs",
+              "RelativeToolTip": "ApiController\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T14:38:56.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TagServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController.Tests\\Services\\TagServiceTests.cs",
+              "RelativeDocumentMoniker": "ApiController.Tests\\Services\\TagServiceTests.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController.Tests\\Services\\TagServiceTests.cs",
+              "RelativeToolTip": "ApiController.Tests\\Services\\TagServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T15:46:36.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "ApiController\\Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "ApiController\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAASwEAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T14:35:31.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Utils\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "ApiController\\Utils\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Utils\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "ApiController\\Utils\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T14:42:04.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiController\\appsettings.json",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\appsettings.json",
+              "RelativeToolTip": "ApiController\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-04T14:46:50.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TagDto.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Models\\Dtos\\TagDto.cs",
+              "RelativeDocumentMoniker": "ApiController\\Models\\Dtos\\TagDto.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Models\\Dtos\\TagDto.cs",
+              "RelativeToolTip": "ApiController\\Models\\Dtos\\TagDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T15:09:28.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateTagDto.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Models\\Dtos\\CreateTagDto.cs",
+              "RelativeDocumentMoniker": "ApiController\\Models\\Dtos\\CreateTagDto.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Models\\Dtos\\CreateTagDto.cs",
+              "RelativeToolTip": "ApiController\\Models\\Dtos\\CreateTagDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T14:42:43.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaskServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController.Tests\\Services\\TaskServiceTests.cs",
+              "RelativeDocumentMoniker": "ApiController.Tests\\Services\\TaskServiceTests.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController.Tests\\Services\\TaskServiceTests.cs",
+              "RelativeToolTip": "ApiController.Tests\\Services\\TaskServiceTests.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwCEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T15:46:23.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TaskTag.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Models\\TaskTag.cs",
+              "RelativeDocumentMoniker": "ApiController\\Models\\TaskTag.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Models\\TaskTag.cs",
+              "RelativeToolTip": "ApiController\\Models\\TaskTag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T15:35:17.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Tag.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Models\\Tag.cs",
+              "RelativeDocumentMoniker": "ApiController\\Models\\Tag.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Models\\Tag.cs",
+              "RelativeToolTip": "ApiController\\Models\\Tag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T14:42:49.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Services\\TaskService.cs",
+              "RelativeDocumentMoniker": "ApiController\\Services\\TaskService.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Services\\TaskService.cs",
+              "RelativeToolTip": "ApiController\\Services\\TaskService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T14:43:32.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateTaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Models\\Dtos\\CreateTaskDto.cs",
+              "RelativeDocumentMoniker": "ApiController\\Models\\Dtos\\CreateTaskDto.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Models\\Dtos\\CreateTaskDto.cs",
+              "RelativeToolTip": "ApiController\\Models\\Dtos\\CreateTaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T15:04:56.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TagService.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Services\\TagService.cs",
+              "RelativeDocumentMoniker": "ApiController\\Services\\TagService.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Services\\TagService.cs",
+              "RelativeToolTip": "ApiController\\Services\\TagService.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAmwB4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T14:43:24.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Task.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Models\\Task.cs",
+              "RelativeDocumentMoniker": "ApiController\\Models\\Task.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Models\\Task.cs",
+              "RelativeToolTip": "ApiController\\Models\\Task.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T15:24:52.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ExceptionHandlingMiddlewareTests.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController.Tests\\Utils\\ExceptionHandlingMiddlewareTests.cs",
+              "RelativeDocumentMoniker": "ApiController.Tests\\Utils\\ExceptionHandlingMiddlewareTests.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController.Tests\\Utils\\ExceptionHandlingMiddlewareTests.cs",
+              "RelativeToolTip": "ApiController.Tests\\Utils\\ExceptionHandlingMiddlewareTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T15:53:27.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ITaskService.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Services\\ITaskService.cs",
+              "RelativeDocumentMoniker": "ApiController\\Services\\ITaskService.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Services\\ITaskService.cs",
+              "RelativeToolTip": "ApiController\\Services\\ITaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T15:09:59.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ITagService.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Services\\ITagService.cs",
+              "RelativeDocumentMoniker": "ApiController\\Services\\ITagService.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Services\\ITagService.cs",
+              "RelativeToolTip": "ApiController\\Services\\ITagService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA4wAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T15:13:49.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Models\\Dtos\\TaskDto.cs",
+              "RelativeDocumentMoniker": "ApiController\\Models\\Dtos\\TaskDto.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Models\\Dtos\\TaskDto.cs",
+              "RelativeToolTip": "ApiController\\Models\\Dtos\\TaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T15:09:10.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ErrorHandler.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Utils\\ErrorHandler.cs",
+              "RelativeDocumentMoniker": "ApiController\\Utils\\ErrorHandler.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Utils\\ErrorHandler.cs",
+              "RelativeToolTip": "ApiController\\Utils\\ErrorHandler.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T14:41:56.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "ApiController\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "ApiController\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T15:34:53.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20250904130246_ChangeIdToGuid.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Migrations\\20250904130246_ChangeIdToGuid.cs",
+              "RelativeDocumentMoniker": "ApiController\\Migrations\\20250904130246_ChangeIdToGuid.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Migrations\\20250904130246_ChangeIdToGuid.cs",
+              "RelativeToolTip": "ApiController\\Migrations\\20250904130246_ChangeIdToGuid.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T15:34:52.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20250904123550_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Migrations\\20250904123550_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ApiController\\Migrations\\20250904123550_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Migrations\\20250904123550_InitialCreate.cs",
+              "RelativeToolTip": "ApiController\\Migrations\\20250904123550_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T15:34:51.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ApiController\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ApiController\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T14:35:37.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TagsController.cs",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Controllers\\TagsController.cs",
+              "RelativeDocumentMoniker": "ApiController\\Controllers\\TagsController.cs",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Controllers\\TagsController.cs",
+              "RelativeToolTip": "ApiController\\Controllers\\TagsController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwCoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T14:29:54.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ApiController\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ApiController\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-04T14:47:54.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ApiController.http",
+              "DocumentMoniker": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\ApiController.http",
+              "RelativeDocumentMoniker": "ApiController\\ApiController.http",
+              "ToolTip": "C:\\Users\\SA-SI-BENGFOOK\\Desktop\\RnD\\Infineon\\ApiController\\ApiController\\ApiController\\ApiController.http",
+              "RelativeToolTip": "ApiController\\ApiController.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-04T14:47:17.372Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "8J40JRvCCv/z7+nuc4XnqKXeZiSY07xw99wamTU4ni4=",
+  "Source": "ApiController",
+  "BasePath": "_content/ApiController",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
